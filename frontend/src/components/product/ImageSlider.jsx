@@ -22,7 +22,7 @@ const ImageSlider = ({ images, productName }) => {
                     <button 
                         key={index}
                         onClick={() => setMainImage(image)}
-                        className={`flex-shrink-0 w-20 h-20 border-2 rounded-md overflow-hidden transition-all duration-200 ${
+                        className={`shrink-0 w-20 h-20 border-2 rounded-md overflow-hidden transition-all duration-200 ${
                             mainImage === image ? 'border-blue-500 scale-105 shadow-md' : 'border-gray-200 hover:border-blue-300 opacity-70 hover:opacity-100'
                         }`}
                         aria-label={`View image ${index + 1}`}
